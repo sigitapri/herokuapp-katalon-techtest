@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>make Appointment with blank mandatory</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1033c06c-9a98-4dbe-a20d-042661c8d2de</testCaseGuid>
+</TestCaseEntity>
